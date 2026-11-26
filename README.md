@@ -1,9 +1,19 @@
-# Tal Inbar
-
-### Industrial Engineering & Management Student
-
-I am a third-year Industrial Engineering and Management student at Ben-Gurion University of the Negev, currently seeking my first professional role in the industry. As a veteran of an elite IDF unit, I bring a high level of discipline, leadership, and the ability to excel in high-pressure, complex environments.
-
-My academic and personal journey is driven by a deep passion for the intersection of data, marketing, and product management. I specialize in transforming complex datasets into actionable business insights while maintaining a strong focus on user-centric design and effective communication with cross-functional teams.
-
-📫 **Let's Connect:** [LinkedIn](linkedin.com/in/tal-inbar-a1a0a8345) | [Email](mailto:talinbar10@gmail.com)
+Hi, I'm Tal Inbar
+4th-year Industrial Engineering & Management student (Information Systems major) at Ben-Gurion University | Data, Product & AI
+I work at BlackRabbit, where I analyze customer behavior and booking drop-offs, build data dashboards and develop AI agents and automations that save the team daily manual work. I enjoy the space between business and data: understanding what people need, turning it into clear requirements and checking in the data whether it worked.
+Before that I managed daily operations at a retail business and served as a combat team leader in the IDF (Egoz and Golani units).
+What I work with
+Data & BI: SQL (SQL Server), MongoDB, Snowflake, Power BI, Tableau, Advanced Excel (Pivot Tables, VBA)
+Programming: Python (Pandas, NumPy, Matplotlib), R, C#
+AI: Claude, Claude Code, ChatGPT, Gemini, Cursor, NotebookLM, AI agents and workflow automation
+Systems & Process: Requirements specification, BPMN, Use Cases, ERD, MS Project, Monday.com
+Featured projects
+Project	What it shows
+Electricity Grid BI Analytics	Star-schema data warehouse, Tableau dashboards and an Excel OLAP tool on real utility data
+RainTomorrow Weather ML Pipeline	End-to-end data pipeline in Python: API collection, data quality checks, feature engineering
+Northwind SQL to MongoDB	Business SQL queries and migration of a relational model to a NoSQL document model
+Information Systems Analysis & Design	Gap analysis, BPMN and Use Cases, then a C# desktop app with a SQL Server database
+Water Park Simulation	Discrete-event simulation in Python to find bottlenecks
+Spotify Popularity Regression	Linear regression in R on 18,000+ songs, outlier handling and model selection
+Let's connect
+LinkedIn | Email
